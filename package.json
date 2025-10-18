@@ -5,7 +5,7 @@
   "scripts": {
     "init-tables": "node scripts/init_tables.cjs",
     "generate": "prisma generate",
-    "start": "tsx src/index.ts",
+    "start": "tsx watch src/index.ts",
     "postinstall": "npm run generate",
     "push": "prisma db push",
     "seed": "prisma db seed"
